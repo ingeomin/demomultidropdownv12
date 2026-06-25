@@ -1,0 +1,74 @@
+.header {
+   /* background-color: black; */
+    margin:auto;
+    width: 1280px;
+}
+.header ul {
+    background-color: black;
+    list-style: none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.header ul li {
+    border-right:1px solid gray;
+    color: white;
+    font-size:14px;
+    padding:1rem 2rem;
+}
+
+.btnStyle {
+    background-color: transparent;
+    color:white;
+    border:none;
+    display:flex;
+    align-items:center;
+}
+
+.parent {
+
+    position:relative;
+}
+
+.subMenuDropdown {
+    position:absolute;
+    left:0;
+    margin-top:18px;
+    padding:0;
+    display:none !important;
+    flex-direction:column;
+    min-width:200px;
+}
+
+.subMenuDropdown li {
+    border:1px solid gray;
+    width:100%;
+}
+
+.subMenuDropdownStyle{
+    position:absolute;
+    left:100%;
+    top:-18px;
+}
+
+.showMenu{
+    display:block !important;
+}
+
+.hideMenu{
+    display:none !important;
+}
+
+.ArrowDown {
+    margin-left:10px;
+    border-top:0.5rem solid gray;
+    border-left:0.4rem solid transparent;
+    border-right:0.4rem solid transparent;
+}
+
+.ArrowRight {
+    margin-left:10px;
+    border-left:0.5rem solid gray;
+    border-top:0.4rem solid transparent;
+    border-bottom:0.4rem solid transparent;
+}
